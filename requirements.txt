@@ -1,0 +1,4 @@
+ultralytics
+roboflow
+matplotlib
+opencv-python
